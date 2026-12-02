@@ -1,0 +1,3067 @@
+{
+  "application": "Momentum",
+  "schema_version": 1,
+  "saved_at": "2026-12-02T19:18:12",
+  "count": 161,
+  "tasks": [
+    {
+      "task_id": "T-0001",
+      "title": "Practice Python problems",
+      "description": "Break the work into small steps and finish the first one today.",
+      "category": "Study",
+      "priority": "Critical",
+      "priority_source": "auto",
+      "status": "Completed",
+      "created_at": "2026-09-04",
+      "due_date": "2026-09-06",
+      "completed_at": "2026-09-07",
+      "estimated_hours": 1.0,
+      "actual_hours": 1.1,
+      "tags": [
+        "revision",
+        "notes"
+      ],
+      "notes": ""
+    },
+    {
+      "task_id": "T-0002",
+      "title": "Prepare for Economics quiz",
+      "description": "Capture notes so the next session starts quickly.",
+      "category": "Study",
+      "priority": "High",
+      "priority_source": "auto",
+      "status": "Completed",
+      "created_at": "2026-09-04",
+      "due_date": "2026-09-11",
+      "completed_at": "2026-09-10",
+      "estimated_hours": 2.0,
+      "actual_hours": 1.7,
+      "tags": [
+        "exam",
+        "revision"
+      ],
+      "notes": ""
+    },
+    {
+      "task_id": "T-0003",
+      "title": "Read Databases chapter",
+      "description": "Block 45 minutes of focused time and remove distractions.",
+      "category": "Study",
+      "priority": "Critical",
+      "priority_source": "auto",
+      "status": "In Progress",
+      "created_at": "2026-09-05",
+      "due_date": "2026-09-07",
+      "completed_at": null,
+      "estimated_hours": 2.0,
+      "actual_hours": 0.0,
+      "tags": [
+        "revision",
+        "notes"
+      ],
+      "notes": ""
+    },
+    {
+      "task_id": "T-0004",
+      "title": "Review Design system pull requests",
+      "description": "Block 45 minutes of focused time and remove distractions.",
+      "category": "Work",
+      "priority": "High",
+      "priority_source": "auto",
+      "status": "Completed",
+      "created_at": "2026-09-05",
+      "due_date": "2026-09-08",
+      "completed_at": "2026-09-08",
+      "estimated_hours": 0.5,
+      "actual_hours": 0.4,
+      "tags": [
+        "review",
+        "documentation"
+      ],
+      "notes": ""
+    },
+    {
+      "task_id": "T-0005",
+      "title": "Complete Databases assignment",
+      "description": "Double-check the requirements before marking this done.",
+      "category": "Study",
+      "priority": "Medium",
+      "priority_source": "auto",
+      "status": "Pending",
+      "created_at": "2026-09-06",
+      "due_date": "2026-09-20",
+      "completed_at": null,
+      "estimated_hours": 2.0,
+      "actual_hours": 0.0,
+      "tags": [
+        "exam",
+        "assignment"
+      ],
+      "notes": ""
+    },
+    {
+      "task_id": "T-0006",
+      "title": "Review Dashboard pull requests",
+      "description": "Follow up on outstanding items and record the outcome.",
+      "category": "Work",
+      "priority": "High",
+      "priority_source": "auto",
+      "status": "Completed",
+      "created_at": "2026-09-07",
+      "due_date": "2026-09-17",
+      "completed_at": "2026-09-08",
+      "estimated_hours": 3.0,
+      "actual_hours": 3.3,
+      "tags": [
+        "deadline",
+        "meeting"
+      ],
+      "notes": ""
+    },
+    {
+      "task_id": "T-0007",
+      "title": "Review Design system pull requests",
+      "description": "Break the work into small steps and finish the first one today.",
+      "category": "Work",
+      "priority": "Critical",
+      "priority_source": "auto",
+      "status": "Cancelled",
+      "created_at": "2026-09-07",
+      "due_date": "2026-09-09",
+      "completed_at": null,
+      "estimated_hours": 4.0,
+      "actual_hours": 0.0,
+      "tags": [
+        "deadline",
+        "meeting"
+      ],
+      "notes": ""
+    },
+    {
+      "task_id": "T-0008",
+      "title": "Finish Design system report",
+      "description": "Block 45 minutes of focused time and remove distractions.",
+      "category": "Work",
+      "priority": "High",
+      "priority_source": "auto",
+      "status": "Completed",
+      "created_at": "2026-09-08",
+      "due_date": "2026-09-18",
+      "completed_at": "2026-09-18",
+      "estimated_hours": 4.0,
+      "actual_hours": 4.0,
+      "tags": [
+        "deadline",
+        "meeting"
+      ],
+      "notes": ""
+    },
+    {
+      "task_id": "T-0009",
+      "title": "Evening walk",
+      "description": "Break the work into small steps and finish the first one today.",
+      "category": "Health",
+      "priority": "High",
+      "priority_source": "auto",
+      "status": "Completed",
+      "created_at": "2026-09-08",
+      "due_date": "2026-09-13",
+      "completed_at": "2026-09-15",
+      "estimated_hours": 6.0,
+      "actual_hours": 6.2,
+      "tags": [
+        "exercise",
+        "wellbeing"
+      ],
+      "notes": ""
+    },
+    {
+      "task_id": "T-0010",
+      "title": "Read Economics chapter",
+      "description": "Break the work into small steps and finish the first one today.",
+      "category": "Study",
+      "priority": "High",
+      "priority_source": "auto",
+      "status": "Completed",
+      "created_at": "2026-09-09",
+      "due_date": "2026-09-14",
+      "completed_at": "2026-09-11",
+      "estimated_hours": 6.0,
+      "actual_hours": 8.0,
+      "tags": [
+        "revision",
+        "exam"
+      ],
+      "notes": ""
+    },
+    {
+      "task_id": "T-0011",
+      "title": "Meal prep for the week",
+      "description": "Follow up on outstanding items and record the outcome.",
+      "category": "Health",
+      "priority": "High",
+      "priority_source": "auto",
+      "status": "Completed",
+      "created_at": "2026-09-10",
+      "due_date": "2026-09-15",
+      "completed_at": "2026-09-18",
+      "estimated_hours": 1.5,
+      "actual_hours": 2.0,
+      "tags": [
+        "exercise",
+        "appointment"
+      ],
+      "notes": ""
+    },
+    {
+      "task_id": "T-0012",
+      "title": "Plan Dashboard sprint",
+      "description": "Capture notes so the next session starts quickly.",
+      "category": "Work",
+      "priority": "Critical",
+      "priority_source": "auto",
+      "status": "Completed",
+      "created_at": "2026-09-10",
+      "due_date": "2026-09-12",
+      "completed_at": "2026-09-12",
+      "estimated_hours": 4.0,
+      "actual_hours": 5.2,
+      "tags": [
+        "review",
+        "deadline"
+      ],
+      "notes": ""
+    },
+    {
+      "task_id": "T-0013",
+      "title": "Practice Databases problems",
+      "description": "Break the work into small steps and finish the first one today.",
+      "category": "Study",
+      "priority": "Critical",
+      "priority_source": "auto",
+      "status": "Pending",
+      "created_at": "2026-09-10",
+      "due_date": "2026-09-11",
+      "completed_at": null,
+      "estimated_hours": 2.0,
+      "actual_hours": 0.0,
+      "tags": [
+        "revision",
+        "exam"
+      ],
+      "notes": ""
+    },
+    {
+      "task_id": "T-0014",
+      "title": "Prepare for Python quiz",
+      "description": "Follow up on outstanding items and record the outcome.",
+      "category": "Study",
+      "priority": "High",
+      "priority_source": "auto",
+      "status": "Pending",
+      "created_at": "2026-09-11",
+      "due_date": "2026-09-21",
+      "completed_at": null,
+      "estimated_hours": 8.0,
+      "actual_hours": 0.0,
+      "tags": [
+        "exam",
+        "notes"
+      ],
+      "notes": ""
+    },
+    {
+      "task_id": "T-0015",
+      "title": "Compare savings accounts",
+      "description": "Double-check the requirements before marking this done.",
+      "category": "Finance",
+      "priority": "Medium",
+      "priority_source": "auto",
+      "status": "Completed",
+      "created_at": "2026-09-11",
+      "due_date": "2026-09-25",
+      "completed_at": "2026-09-21",
+      "estimated_hours": 2.0,
+      "actual_hours": 2.2,
+      "tags": [
+        "tax",
+        "budget"
+      ],
+      "notes": ""
+    },
+    {
+      "task_id": "T-0016",
+      "title": "Revise Economics notes",
+      "description": "Break the work into small steps and finish the first one today.",
+      "category": "Study",
+      "priority": "Critical",
+      "priority_source": "auto",
+      "status": "Completed",
+      "created_at": "2026-09-12",
+      "due_date": "2026-09-14",
+      "completed_at": "2026-09-12",
+      "estimated_hours": 2.0,
+      "actual_hours": 1.7,
+      "tags": [
+        "exam",
+        "revision"
+      ],
+      "notes": ""
+    },
+    {
+      "task_id": "T-0017",
+      "title": "Update Design system documentation",
+      "description": "Break the work into small steps and finish the first one today.",
+      "category": "Work",
+      "priority": "Critical",
+      "priority_source": "auto",
+      "status": "Completed",
+      "created_at": "2026-09-13",
+      "due_date": "2026-09-15",
+      "completed_at": "2026-09-14",
+      "estimated_hours": 8.0,
+      "actual_hours": 6.6,
+      "tags": [
+        "documentation",
+        "deadline"
+      ],
+      "notes": ""
+    },
+    {
+      "task_id": "T-0018",
+      "title": "Update Capstone documentation",
+      "description": "Follow up on outstanding items and record the outcome.",
+      "category": "Work",
+      "priority": "High",
+      "priority_source": "auto",
+      "status": "Completed",
+      "created_at": "2026-09-13",
+      "due_date": "2026-09-23",
+      "completed_at": "2026-09-14",
+      "estimated_hours": 1.0,
+      "actual_hours": 0.9,
+      "tags": [
+        "documentation",
+        "meeting"
+      ],
+      "notes": ""
+    },
+    {
+      "task_id": "T-0019",
+      "title": "Team sync on API migration",
+      "description": "Follow up on outstanding items and record the outcome.",
+      "category": "Work",
+      "priority": "Medium",
+      "priority_source": "auto",
+      "status": "Completed",
+      "created_at": "2026-09-14",
+      "due_date": "2026-09-28",
+      "completed_at": "2026-09-29",
+      "estimated_hours": 1.0,
+      "actual_hours": 1.3,
+      "tags": [
+        "deadline",
+        "documentation"
+      ],
+      "notes": ""
+    },
+    {
+      "task_id": "T-0020",
+      "title": "Team sync on Capstone",
+      "description": "Capture notes so the next session starts quickly.",
+      "category": "Work",
+      "priority": "Critical",
+      "priority_source": "auto",
+      "status": "Completed",
+      "created_at": "2026-09-14",
+      "due_date": "2026-09-16",
+      "completed_at": "2026-09-15",
+      "estimated_hours": 6.0,
+      "actual_hours": 5.3,
+      "tags": [
+        "documentation",
+        "meeting"
+      ],
+      "notes": ""
+    },
+    {
+      "task_id": "T-0021",
+      "title": "Revise Economics notes",
+      "description": "Capture notes so the next session starts quickly.",
+      "category": "Study",
+      "priority": "Critical",
+      "priority_source": "auto",
+      "status": "Completed",
+      "created_at": "2026-09-15",
+      "due_date": "2026-09-16",
+      "completed_at": "2026-09-15",
+      "estimated_hours": 4.0,
+      "actual_hours": 2.9,
+      "tags": [
+        "revision",
+        "notes"
+      ],
+      "notes": ""
+    },
+    {
+      "task_id": "T-0022",
+      "title": "Complete Networks assignment",
+      "description": "Capture notes so the next session starts quickly.",
+      "category": "Study",
+      "priority": "High",
+      "priority_source": "auto",
+      "status": "Completed",
+      "created_at": "2026-09-16",
+      "due_date": "2026-09-23",
+      "completed_at": "2026-09-17",
+      "estimated_hours": 2.0,
+      "actual_hours": 1.9,
+      "tags": [
+        "exam",
+        "assignment"
+      ],
+      "notes": ""
+    },
+    {
+      "task_id": "T-0023",
+      "title": "Gym session",
+      "description": "Capture notes so the next session starts quickly.",
+      "category": "Health",
+      "priority": "High",
+      "priority_source": "auto",
+      "status": "Completed",
+      "created_at": "2026-09-17",
+      "due_date": "2026-09-19",
+      "completed_at": "2026-09-20",
+      "estimated_hours": 3.0,
+      "actual_hours": 2.1,
+      "tags": [
+        "exercise",
+        "wellbeing"
+      ],
+      "notes": ""
+    },
+    {
+      "task_id": "T-0024",
+      "title": "Call family",
+      "description": "Capture notes so the next session starts quickly.",
+      "category": "Personal",
+      "priority": "High",
+      "priority_source": "auto",
+      "status": "Completed",
+      "created_at": "2026-09-18",
+      "due_date": "2026-09-20",
+      "completed_at": "2026-09-20",
+      "estimated_hours": 4.0,
+      "actual_hours": 4.6,
+      "tags": [
+        "errand",
+        "family"
+      ],
+      "notes": ""
+    },
+    {
+      "task_id": "T-0025",
+      "title": "Meal prep for the week",
+      "description": "Block 45 minutes of focused time and remove distractions.",
+      "category": "Health",
+      "priority": "High",
+      "priority_source": "auto",
+      "status": "Completed",
+      "created_at": "2026-09-18",
+      "due_date": "2026-09-20",
+      "completed_at": "2026-09-20",
+      "estimated_hours": 3.0,
+      "actual_hours": 2.4,
+      "tags": [
+        "nutrition",
+        "appointment"
+      ],
+      "notes": ""
+    },
+    {
+      "task_id": "T-0026",
+      "title": "Meal prep for the week",
+      "description": "Block 45 minutes of focused time and remove distractions.",
+      "category": "Health",
+      "priority": "High",
+      "priority_source": "auto",
+      "status": "Completed",
+      "created_at": "2026-09-19",
+      "due_date": "2026-09-22",
+      "completed_at": "2026-09-21",
+      "estimated_hours": 0.5,
+      "actual_hours": 0.4,
+      "tags": [
+        "nutrition",
+        "appointment"
+      ],
+      "notes": ""
+    },
+    {
+      "task_id": "T-0027",
+      "title": "Read Economics chapter",
+      "description": "Block 45 minutes of focused time and remove distractions.",
+      "category": "Study",
+      "priority": "High",
+      "priority_source": "auto",
+      "status": "Completed",
+      "created_at": "2026-09-20",
+      "due_date": "2026-09-27",
+      "completed_at": "2026-09-29",
+      "estimated_hours": 0.5,
+      "actual_hours": 0.5,
+      "tags": [
+        "assignment",
+        "notes"
+      ],
+      "notes": ""
+    },
+    {
+      "task_id": "T-0028",
+      "title": "Practice Databases problems",
+      "description": "Double-check the requirements before marking this done.",
+      "category": "Study",
+      "priority": "High",
+      "priority_source": "auto",
+      "status": "Completed",
+      "created_at": "2026-09-20",
+      "due_date": "2026-09-23",
+      "completed_at": "2026-09-22",
+      "estimated_hours": 2.0,
+      "actual_hours": 2.4,
+      "tags": [
+        "assignment",
+        "revision"
+      ],
+      "notes": ""
+    },
+    {
+      "task_id": "T-0029",
+      "title": "Pay utility bills",
+      "description": "Double-check the requirements before marking this done.",
+      "category": "Finance",
+      "priority": "High",
+      "priority_source": "auto",
+      "status": "Cancelled",
+      "created_at": "2026-09-20",
+      "due_date": "2026-09-22",
+      "completed_at": null,
+      "estimated_hours": 4.0,
+      "actual_hours": 0.0,
+      "tags": [
+        "bills",
+        "tax"
+      ],
+      "notes": ""
+    },
+    {
+      "task_id": "T-0030",
+      "title": "Doctor appointment",
+      "description": "Double-check the requirements before marking this done.",
+      "category": "Health",
+      "priority": "High",
+      "priority_source": "auto",
+      "status": "Cancelled",
+      "created_at": "2026-09-21",
+      "due_date": "2026-09-23",
+      "completed_at": null,
+      "estimated_hours": 2.0,
+      "actual_hours": 0.0,
+      "tags": [
+        "appointment",
+        "nutrition"
+      ],
+      "notes": ""
+    },
+    {
+      "task_id": "T-0031",
+      "title": "Pay utility bills",
+      "description": "Capture notes so the next session starts quickly.",
+      "category": "Finance",
+      "priority": "High",
+      "priority_source": "auto",
+      "status": "Completed",
+      "created_at": "2026-09-22",
+      "due_date": "2026-09-27",
+      "completed_at": "2026-09-24",
+      "estimated_hours": 4.0,
+      "actual_hours": 3.7,
+      "tags": [
+        "tax",
+        "savings"
+      ],
+      "notes": ""
+    },
+    {
+      "task_id": "T-0032",
+      "title": "Sort email inbox",
+      "description": "Capture notes so the next session starts quickly.",
+      "category": "Other",
+      "priority": "High",
+      "priority_source": "auto",
+      "status": "Completed",
+      "created_at": "2026-09-22",
+      "due_date": "2026-09-23",
+      "completed_at": "2026-09-26",
+      "estimated_hours": 3.0,
+      "actual_hours": 2.2,
+      "tags": [
+        "misc",
+        "maintenance"
+      ],
+      "notes": ""
+    },
+    {
+      "task_id": "T-0033",
+      "title": "Meal prep for the week",
+      "description": "Double-check the requirements before marking this done.",
+      "category": "Health",
+      "priority": "Medium",
+      "priority_source": "auto",
+      "status": "Completed",
+      "created_at": "2026-09-22",
+      "due_date": "2026-09-29",
+      "completed_at": "2026-09-26",
+      "estimated_hours": 1.0,
+      "actual_hours": 0.7,
+      "tags": [
+        "exercise",
+        "appointment"
+      ],
+      "notes": ""
+    },
+    {
+      "task_id": "T-0034",
+      "title": "Call family",
+      "description": "Block 45 minutes of focused time and remove distractions.",
+      "category": "Personal",
+      "priority": "High",
+      "priority_source": "auto",
+      "status": "Completed",
+      "created_at": "2026-09-23",
+      "due_date": "2026-09-24",
+      "completed_at": "2026-09-23",
+      "estimated_hours": 4.0,
+      "actual_hours": 4.7,
+      "tags": [
+        "family",
+        "weekend"
+      ],
+      "notes": ""
+    },
+    {
+      "task_id": "T-0035",
+      "title": "Update Client portal documentation",
+      "description": "Follow up on outstanding items and record the outcome.",
+      "category": "Work",
+      "priority": "High",
+      "priority_source": "auto",
+      "status": "Completed",
+      "created_at": "2026-09-23",
+      "due_date": "2026-09-30",
+      "completed_at": "2026-09-29",
+      "estimated_hours": 1.5,
+      "actual_hours": 1.7,
+      "tags": [
+        "review",
+        "deadline"
+      ],
+      "notes": ""
+    },
+    {
+      "task_id": "T-0036",
+      "title": "Groceries and errands",
+      "description": "Capture notes so the next session starts quickly.",
+      "category": "Personal",
+      "priority": "High",
+      "priority_source": "auto",
+      "status": "Cancelled",
+      "created_at": "2026-09-23",
+      "due_date": "2026-09-25",
+      "completed_at": null,
+      "estimated_hours": 6.0,
+      "actual_hours": 0.0,
+      "tags": [
+        "family",
+        "home"
+      ],
+      "notes": ""
+    },
+    {
+      "task_id": "T-0037",
+      "title": "Organise photo library",
+      "description": "Follow up on outstanding items and record the outcome.",
+      "category": "Personal",
+      "priority": "Medium",
+      "priority_source": "auto",
+      "status": "Completed",
+      "created_at": "2026-09-24",
+      "due_date": "2026-10-04",
+      "completed_at": "2026-10-03",
+      "estimated_hours": 1.0,
+      "actual_hours": 0.9,
+      "tags": [
+        "family",
+        "errand"
+      ],
+      "notes": ""
+    },
+    {
+      "task_id": "T-0038",
+      "title": "Gym session",
+      "description": "Capture notes so the next session starts quickly.",
+      "category": "Health",
+      "priority": "Critical",
+      "priority_source": "auto",
+      "status": "Completed",
+      "created_at": "2026-09-24",
+      "due_date": "2026-09-26",
+      "completed_at": "2026-09-25",
+      "estimated_hours": 8.0,
+      "actual_hours": 7.8,
+      "tags": [
+        "nutrition",
+        "appointment"
+      ],
+      "notes": ""
+    },
+    {
+      "task_id": "T-0039",
+      "title": "Team sync on Capstone",
+      "description": "Capture notes so the next session starts quickly.",
+      "category": "Work",
+      "priority": "Medium",
+      "priority_source": "auto",
+      "status": "Completed",
+      "created_at": "2026-09-25",
+      "due_date": "2026-10-09",
+      "completed_at": "2026-10-07",
+      "estimated_hours": 1.0,
+      "actual_hours": 1.3,
+      "tags": [
+        "documentation",
+        "meeting"
+      ],
+      "notes": ""
+    },
+    {
+      "task_id": "T-0040",
+      "title": "Groceries and errands",
+      "description": "Double-check the requirements before marking this done.",
+      "category": "Personal",
+      "priority": "Medium",
+      "priority_source": "auto",
+      "status": "Completed",
+      "created_at": "2026-09-25",
+      "due_date": "2026-10-09",
+      "completed_at": "2026-10-14",
+      "estimated_hours": 8.0,
+      "actual_hours": 7.2,
+      "tags": [
+        "weekend",
+        "family"
+      ],
+      "notes": ""
+    },
+    {
+      "task_id": "T-0041",
+      "title": "Read Networks chapter",
+      "description": "Block 45 minutes of focused time and remove distractions.",
+      "category": "Study",
+      "priority": "Medium",
+      "priority_source": "auto",
+      "status": "Cancelled",
+      "created_at": "2026-09-26",
+      "due_date": "2026-10-10",
+      "completed_at": null,
+      "estimated_hours": 2.0,
+      "actual_hours": 0.0,
+      "tags": [
+        "notes",
+        "exam"
+      ],
+      "notes": ""
+    },
+    {
+      "task_id": "T-0042",
+      "title": "Review Client portal pull requests",
+      "description": "Break the work into small steps and finish the first one today.",
+      "category": "Work",
+      "priority": "High",
+      "priority_source": "auto",
+      "status": "Pending",
+      "created_at": "2026-09-27",
+      "due_date": "2026-09-30",
+      "completed_at": null,
+      "estimated_hours": 4.0,
+      "actual_hours": 0.0,
+      "tags": [
+        "deadline",
+        "meeting"
+      ],
+      "notes": ""
+    },
+    {
+      "task_id": "T-0043",
+      "title": "Gym session",
+      "description": "Double-check the requirements before marking this done.",
+      "category": "Health",
+      "priority": "High",
+      "priority_source": "auto",
+      "status": "Completed",
+      "created_at": "2026-09-28",
+      "due_date": "2026-10-03",
+      "completed_at": "2026-09-29",
+      "estimated_hours": 4.0,
+      "actual_hours": 5.0,
+      "tags": [
+        "exercise",
+        "appointment"
+      ],
+      "notes": ""
+    },
+    {
+      "task_id": "T-0044",
+      "title": "Practice Databases problems",
+      "description": "Follow up on outstanding items and record the outcome.",
+      "category": "Study",
+      "priority": "Medium",
+      "priority_source": "auto",
+      "status": "Completed",
+      "created_at": "2026-09-29",
+      "due_date": "2026-10-13",
+      "completed_at": "2026-10-11",
+      "estimated_hours": 6.0,
+      "actual_hours": 6.6,
+      "tags": [
+        "notes",
+        "revision"
+      ],
+      "notes": ""
+    },
+    {
+      "task_id": "T-0045",
+      "title": "Update API migration documentation",
+      "description": "Follow up on outstanding items and record the outcome.",
+      "category": "Work",
+      "priority": "High",
+      "priority_source": "auto",
+      "status": "Cancelled",
+      "created_at": "2026-09-30",
+      "due_date": "2026-10-10",
+      "completed_at": null,
+      "estimated_hours": 1.5,
+      "actual_hours": 0.0,
+      "tags": [
+        "meeting",
+        "deadline"
+      ],
+      "notes": ""
+    },
+    {
+      "task_id": "T-0046",
+      "title": "Groceries and errands",
+      "description": "Block 45 minutes of focused time and remove distractions.",
+      "category": "Personal",
+      "priority": "High",
+      "priority_source": "auto",
+      "status": "Completed",
+      "created_at": "2026-10-01",
+      "due_date": "2026-10-03",
+      "completed_at": "2026-10-02",
+      "estimated_hours": 8.0,
+      "actual_hours": 6.7,
+      "tags": [
+        "family",
+        "home"
+      ],
+      "notes": ""
+    },
+    {
+      "task_id": "T-0047",
+      "title": "Update Capstone documentation",
+      "description": "Break the work into small steps and finish the first one today.",
+      "category": "Work",
+      "priority": "High",
+      "priority_source": "auto",
+      "status": "Completed",
+      "created_at": "2026-10-01",
+      "due_date": "2026-10-06",
+      "completed_at": "2026-10-03",
+      "estimated_hours": 0.5,
+      "actual_hours": 0.4,
+      "tags": [
+        "meeting",
+        "documentation"
+      ],
+      "notes": ""
+    },
+    {
+      "task_id": "T-0048",
+      "title": "Revise Economics notes",
+      "description": "Block 45 minutes of focused time and remove distractions.",
+      "category": "Study",
+      "priority": "Critical",
+      "priority_source": "auto",
+      "status": "Completed",
+      "created_at": "2026-10-02",
+      "due_date": "2026-10-04",
+      "completed_at": "2026-10-02",
+      "estimated_hours": 1.5,
+      "actual_hours": 1.5,
+      "tags": [
+        "exam",
+        "revision"
+      ],
+      "notes": ""
+    },
+    {
+      "task_id": "T-0049",
+      "title": "Groceries and errands",
+      "description": "Capture notes so the next session starts quickly.",
+      "category": "Personal",
+      "priority": "High",
+      "priority_source": "auto",
+      "status": "Pending",
+      "created_at": "2026-10-02",
+      "due_date": "2026-10-03",
+      "completed_at": null,
+      "estimated_hours": 0.5,
+      "actual_hours": 0.0,
+      "tags": [
+        "weekend",
+        "home"
+      ],
+      "notes": ""
+    },
+    {
+      "task_id": "T-0050",
+      "title": "Back up laptop",
+      "description": "Break the work into small steps and finish the first one today.",
+      "category": "Other",
+      "priority": "Medium",
+      "priority_source": "auto",
+      "status": "Completed",
+      "created_at": "2026-10-02",
+      "due_date": "2026-10-12",
+      "completed_at": "2026-10-12",
+      "estimated_hours": 2.0,
+      "actual_hours": 2.2,
+      "tags": [
+        "admin",
+        "maintenance"
+      ],
+      "notes": ""
+    },
+    {
+      "task_id": "T-0051",
+      "title": "Groceries and errands",
+      "description": "Break the work into small steps and finish the first one today.",
+      "category": "Personal",
+      "priority": "High",
+      "priority_source": "auto",
+      "status": "Cancelled",
+      "created_at": "2026-10-03",
+      "due_date": "2026-10-04",
+      "completed_at": null,
+      "estimated_hours": 6.0,
+      "actual_hours": 0.0,
+      "tags": [
+        "weekend",
+        "home"
+      ],
+      "notes": ""
+    },
+    {
+      "task_id": "T-0052",
+      "title": "Plan weekend trip",
+      "description": "Capture notes so the next session starts quickly.",
+      "category": "Personal",
+      "priority": "Medium",
+      "priority_source": "auto",
+      "status": "Completed",
+      "created_at": "2026-10-03",
+      "due_date": "2026-10-08",
+      "completed_at": "2026-10-11",
+      "estimated_hours": 1.5,
+      "actual_hours": 1.7,
+      "tags": [
+        "weekend",
+        "home"
+      ],
+      "notes": ""
+    },
+    {
+      "task_id": "T-0053",
+      "title": "Meal prep for the week",
+      "description": "Capture notes so the next session starts quickly.",
+      "category": "Health",
+      "priority": "Medium",
+      "priority_source": "auto",
+      "status": "Completed",
+      "created_at": "2026-10-04",
+      "due_date": "2026-10-18",
+      "completed_at": "2026-10-16",
+      "estimated_hours": 1.0,
+      "actual_hours": 1.0,
+      "tags": [
+        "wellbeing",
+        "nutrition"
+      ],
+      "notes": ""
+    },
+    {
+      "task_id": "T-0054",
+      "title": "Complete Databases assignment",
+      "description": "Block 45 minutes of focused time and remove distractions.",
+      "category": "Study",
+      "priority": "High",
+      "priority_source": "auto",
+      "status": "Pending",
+      "created_at": "2026-10-06",
+      "due_date": "2026-10-09",
+      "completed_at": null,
+      "estimated_hours": 3.0,
+      "actual_hours": 0.0,
+      "tags": [
+        "revision",
+        "exam"
+      ],
+      "notes": ""
+    },
+    {
+      "task_id": "T-0055",
+      "title": "Renew subscription",
+      "description": "Break the work into small steps and finish the first one today.",
+      "category": "Other",
+      "priority": "Medium",
+      "priority_source": "auto",
+      "status": "Completed",
+      "created_at": "2026-10-06",
+      "due_date": "2026-10-11",
+      "completed_at": "2026-10-09",
+      "estimated_hours": 2.0,
+      "actual_hours": 2.0,
+      "tags": [
+        "admin",
+        "maintenance"
+      ],
+      "notes": ""
+    },
+    {
+      "task_id": "T-0056",
+      "title": "Complete Databases assignment",
+      "description": "Double-check the requirements before marking this done.",
+      "category": "Study",
+      "priority": "Critical",
+      "priority_source": "auto",
+      "status": "Completed",
+      "created_at": "2026-10-06",
+      "due_date": "2026-10-09",
+      "completed_at": "2026-10-08",
+      "estimated_hours": 8.0,
+      "actual_hours": 7.4,
+      "tags": [
+        "exam",
+        "assignment"
+      ],
+      "notes": ""
+    },
+    {
+      "task_id": "T-0057",
+      "title": "Complete Databases assignment",
+      "description": "Capture notes so the next session starts quickly.",
+      "category": "Study",
+      "priority": "High",
+      "priority_source": "auto",
+      "status": "Completed",
+      "created_at": "2026-10-07",
+      "due_date": "2026-10-17",
+      "completed_at": "2026-10-11",
+      "estimated_hours": 1.5,
+      "actual_hours": 1.8,
+      "tags": [
+        "exam",
+        "revision"
+      ],
+      "notes": ""
+    },
+    {
+      "task_id": "T-0058",
+      "title": "Review Client portal pull requests",
+      "description": "Follow up on outstanding items and record the outcome.",
+      "category": "Work",
+      "priority": "Critical",
+      "priority_source": "auto",
+      "status": "Completed",
+      "created_at": "2026-10-08",
+      "due_date": "2026-10-09",
+      "completed_at": "2026-10-14",
+      "estimated_hours": 1.5,
+      "actual_hours": 1.3,
+      "tags": [
+        "documentation",
+        "meeting"
+      ],
+      "notes": ""
+    },
+    {
+      "task_id": "T-0059",
+      "title": "File tax receipts",
+      "description": "Double-check the requirements before marking this done.",
+      "category": "Finance",
+      "priority": "High",
+      "priority_source": "auto",
+      "status": "Completed",
+      "created_at": "2026-10-08",
+      "due_date": "2026-10-13",
+      "completed_at": "2026-10-16",
+      "estimated_hours": 8.0,
+      "actual_hours": 10.5,
+      "tags": [
+        "budget",
+        "tax"
+      ],
+      "notes": ""
+    },
+    {
+      "task_id": "T-0060",
+      "title": "Finish Capstone report",
+      "description": "Block 45 minutes of focused time and remove distractions.",
+      "category": "Work",
+      "priority": "Critical",
+      "priority_source": "auto",
+      "status": "Cancelled",
+      "created_at": "2026-10-08",
+      "due_date": "2026-10-10",
+      "completed_at": null,
+      "estimated_hours": 1.5,
+      "actual_hours": 0.0,
+      "tags": [
+        "meeting",
+        "documentation"
+      ],
+      "notes": ""
+    },
+    {
+      "task_id": "T-0061",
+      "title": "Evening walk",
+      "description": "Block 45 minutes of focused time and remove distractions.",
+      "category": "Health",
+      "priority": "High",
+      "priority_source": "auto",
+      "status": "Completed",
+      "created_at": "2026-10-09",
+      "due_date": "2026-10-11",
+      "completed_at": "2026-10-11",
+      "estimated_hours": 6.0,
+      "actual_hours": 8.1,
+      "tags": [
+        "exercise",
+        "appointment"
+      ],
+      "notes": ""
+    },
+    {
+      "task_id": "T-0062",
+      "title": "Complete Discrete Maths assignment",
+      "description": "Double-check the requirements before marking this done.",
+      "category": "Study",
+      "priority": "High",
+      "priority_source": "auto",
+      "status": "Completed",
+      "created_at": "2026-10-10",
+      "due_date": "2026-10-13",
+      "completed_at": "2026-10-10",
+      "estimated_hours": 1.0,
+      "actual_hours": 0.8,
+      "tags": [
+        "notes",
+        "exam"
+      ],
+      "notes": ""
+    },
+    {
+      "task_id": "T-0063",
+      "title": "Clean workspace",
+      "description": "Capture notes so the next session starts quickly.",
+      "category": "Personal",
+      "priority": "Medium",
+      "priority_source": "auto",
+      "status": "Completed",
+      "created_at": "2026-10-10",
+      "due_date": "2026-10-13",
+      "completed_at": "2026-10-11",
+      "estimated_hours": 3.0,
+      "actual_hours": 3.9,
+      "tags": [
+        "home",
+        "weekend"
+      ],
+      "notes": ""
+    },
+    {
+      "task_id": "T-0064",
+      "title": "Complete Discrete Maths assignment",
+      "description": "Capture notes so the next session starts quickly.",
+      "category": "Study",
+      "priority": "High",
+      "priority_source": "auto",
+      "status": "Completed",
+      "created_at": "2026-10-10",
+      "due_date": "2026-10-13",
+      "completed_at": "2026-10-12",
+      "estimated_hours": 1.5,
+      "actual_hours": 1.6,
+      "tags": [
+        "exam",
+        "assignment"
+      ],
+      "notes": ""
+    },
+    {
+      "task_id": "T-0065",
+      "title": "Doctor appointment",
+      "description": "Capture notes so the next session starts quickly.",
+      "category": "Health",
+      "priority": "High",
+      "priority_source": "auto",
+      "status": "Completed",
+      "created_at": "2026-10-11",
+      "due_date": "2026-10-18",
+      "completed_at": "2026-10-17",
+      "estimated_hours": 8.0,
+      "actual_hours": 9.4,
+      "tags": [
+        "appointment",
+        "exercise"
+      ],
+      "notes": ""
+    },
+    {
+      "task_id": "T-0066",
+      "title": "Sort email inbox",
+      "description": "Double-check the requirements before marking this done.",
+      "category": "Other",
+      "priority": "Low",
+      "priority_source": "auto",
+      "status": "Completed",
+      "created_at": "2026-10-12",
+      "due_date": "2026-10-26",
+      "completed_at": "2026-10-14",
+      "estimated_hours": 3.0,
+      "actual_hours": 3.0,
+      "tags": [
+        "reading",
+        "admin"
+      ],
+      "notes": ""
+    },
+    {
+      "task_id": "T-0067",
+      "title": "Update API migration documentation",
+      "description": "Double-check the requirements before marking this done.",
+      "category": "Work",
+      "priority": "High",
+      "priority_source": "auto",
+      "status": "Completed",
+      "created_at": "2026-10-13",
+      "due_date": "2026-10-16",
+      "completed_at": "2026-10-14",
+      "estimated_hours": 6.0,
+      "actual_hours": 5.5,
+      "tags": [
+        "review",
+        "documentation"
+      ],
+      "notes": ""
+    },
+    {
+      "task_id": "T-0068",
+      "title": "Sort email inbox",
+      "description": "Break the work into small steps and finish the first one today.",
+      "category": "Other",
+      "priority": "High",
+      "priority_source": "auto",
+      "status": "Completed",
+      "created_at": "2026-10-13",
+      "due_date": "2026-10-14",
+      "completed_at": "2026-10-14",
+      "estimated_hours": 4.0,
+      "actual_hours": 5.0,
+      "tags": [
+        "misc",
+        "maintenance"
+      ],
+      "notes": ""
+    },
+    {
+      "task_id": "T-0069",
+      "title": "Prepare for Databases quiz",
+      "description": "Follow up on outstanding items and record the outcome.",
+      "category": "Study",
+      "priority": "High",
+      "priority_source": "auto",
+      "status": "Completed",
+      "created_at": "2026-10-13",
+      "due_date": "2026-10-27",
+      "completed_at": "2026-10-16",
+      "estimated_hours": 8.0,
+      "actual_hours": 7.0,
+      "tags": [
+        "exam",
+        "assignment"
+      ],
+      "notes": ""
+    },
+    {
+      "task_id": "T-0070",
+      "title": "Finish Design system report",
+      "description": "Break the work into small steps and finish the first one today.",
+      "category": "Work",
+      "priority": "Medium",
+      "priority_source": "auto",
+      "status": "Completed",
+      "created_at": "2026-10-14",
+      "due_date": "2026-10-28",
+      "completed_at": "2026-10-14",
+      "estimated_hours": 2.0,
+      "actual_hours": 2.1,
+      "tags": [
+        "deadline",
+        "meeting"
+      ],
+      "notes": ""
+    },
+    {
+      "task_id": "T-0071",
+      "title": "Finish Dashboard report",
+      "description": "Follow up on outstanding items and record the outcome.",
+      "category": "Work",
+      "priority": "High",
+      "priority_source": "auto",
+      "status": "Completed",
+      "created_at": "2026-10-14",
+      "due_date": "2026-10-19",
+      "completed_at": "2026-10-17",
+      "estimated_hours": 3.0,
+      "actual_hours": 4.0,
+      "tags": [
+        "documentation",
+        "review"
+      ],
+      "notes": ""
+    },
+    {
+      "task_id": "T-0072",
+      "title": "Complete Economics assignment",
+      "description": "Block 45 minutes of focused time and remove distractions.",
+      "category": "Study",
+      "priority": "High",
+      "priority_source": "auto",
+      "status": "Pending",
+      "created_at": "2026-10-14",
+      "due_date": "2026-10-24",
+      "completed_at": null,
+      "estimated_hours": 1.5,
+      "actual_hours": 0.0,
+      "tags": [
+        "notes",
+        "assignment"
+      ],
+      "notes": ""
+    },
+    {
+      "task_id": "T-0073",
+      "title": "Groceries and errands",
+      "description": "Double-check the requirements before marking this done.",
+      "category": "Personal",
+      "priority": "Medium",
+      "priority_source": "auto",
+      "status": "Pending",
+      "created_at": "2026-10-15",
+      "due_date": "2026-10-29",
+      "completed_at": null,
+      "estimated_hours": 8.0,
+      "actual_hours": 0.0,
+      "tags": [
+        "weekend",
+        "home"
+      ],
+      "notes": ""
+    },
+    {
+      "task_id": "T-0074",
+      "title": "Plan API migration sprint",
+      "description": "Follow up on outstanding items and record the outcome.",
+      "category": "Work",
+      "priority": "High",
+      "priority_source": "auto",
+      "status": "In Progress",
+      "created_at": "2026-10-15",
+      "due_date": "2026-10-18",
+      "completed_at": null,
+      "estimated_hours": 2.0,
+      "actual_hours": 0.0,
+      "tags": [
+        "documentation",
+        "meeting"
+      ],
+      "notes": ""
+    },
+    {
+      "task_id": "T-0075",
+      "title": "Compare savings accounts",
+      "description": "Follow up on outstanding items and record the outcome.",
+      "category": "Finance",
+      "priority": "High",
+      "priority_source": "auto",
+      "status": "Completed",
+      "created_at": "2026-10-15",
+      "due_date": "2026-10-25",
+      "completed_at": "2026-10-29",
+      "estimated_hours": 8.0,
+      "actual_hours": 10.7,
+      "tags": [
+        "tax",
+        "budget"
+      ],
+      "notes": ""
+    },
+    {
+      "task_id": "T-0076",
+      "title": "Fix desk setup",
+      "description": "Block 45 minutes of focused time and remove distractions.",
+      "category": "Other",
+      "priority": "High",
+      "priority_source": "auto",
+      "status": "Completed",
+      "created_at": "2026-10-16",
+      "due_date": "2026-10-17",
+      "completed_at": "2026-10-16",
+      "estimated_hours": 8.0,
+      "actual_hours": 6.0,
+      "tags": [
+        "reading",
+        "misc"
+      ],
+      "notes": ""
+    },
+    {
+      "task_id": "T-0077",
+      "title": "Clean workspace",
+      "description": "Break the work into small steps and finish the first one today.",
+      "category": "Personal",
+      "priority": "Medium",
+      "priority_source": "auto",
+      "status": "Completed",
+      "created_at": "2026-10-17",
+      "due_date": "2026-10-22",
+      "completed_at": "2026-10-26",
+      "estimated_hours": 4.0,
+      "actual_hours": 5.1,
+      "tags": [
+        "errand",
+        "weekend"
+      ],
+      "notes": ""
+    },
+    {
+      "task_id": "T-0078",
+      "title": "Clean workspace",
+      "description": "Block 45 minutes of focused time and remove distractions.",
+      "category": "Personal",
+      "priority": "Medium",
+      "priority_source": "auto",
+      "status": "Completed",
+      "created_at": "2026-10-17",
+      "due_date": "2026-10-22",
+      "completed_at": "2026-10-17",
+      "estimated_hours": 1.0,
+      "actual_hours": 1.0,
+      "tags": [
+        "errand",
+        "weekend"
+      ],
+      "notes": ""
+    },
+    {
+      "task_id": "T-0079",
+      "title": "Practice Databases problems",
+      "description": "Break the work into small steps and finish the first one today.",
+      "category": "Study",
+      "priority": "Critical",
+      "priority_source": "auto",
+      "status": "Completed",
+      "created_at": "2026-10-18",
+      "due_date": "2026-10-20",
+      "completed_at": "2026-10-18",
+      "estimated_hours": 2.0,
+      "actual_hours": 1.6,
+      "tags": [
+        "notes",
+        "exam"
+      ],
+      "notes": ""
+    },
+    {
+      "task_id": "T-0080",
+      "title": "Plan Dashboard sprint",
+      "description": "Capture notes so the next session starts quickly.",
+      "category": "Work",
+      "priority": "High",
+      "priority_source": "auto",
+      "status": "Completed",
+      "created_at": "2026-10-19",
+      "due_date": "2026-10-24",
+      "completed_at": "2026-10-22",
+      "estimated_hours": 3.0,
+      "actual_hours": 3.9,
+      "tags": [
+        "deadline",
+        "meeting"
+      ],
+      "notes": ""
+    },
+    {
+      "task_id": "T-0081",
+      "title": "Review Client portal pull requests",
+      "description": "Double-check the requirements before marking this done.",
+      "category": "Work",
+      "priority": "High",
+      "priority_source": "auto",
+      "status": "Completed",
+      "created_at": "2026-10-19",
+      "due_date": "2026-10-29",
+      "completed_at": "2026-10-23",
+      "estimated_hours": 6.0,
+      "actual_hours": 5.0,
+      "tags": [
+        "documentation",
+        "meeting"
+      ],
+      "notes": ""
+    },
+    {
+      "task_id": "T-0082",
+      "title": "Organise photo library",
+      "description": "Double-check the requirements before marking this done.",
+      "category": "Personal",
+      "priority": "High",
+      "priority_source": "auto",
+      "status": "Completed",
+      "created_at": "2026-10-20",
+      "due_date": "2026-10-21",
+      "completed_at": "2026-10-20",
+      "estimated_hours": 6.0,
+      "actual_hours": 7.8,
+      "tags": [
+        "family",
+        "errand"
+      ],
+      "notes": ""
+    },
+    {
+      "task_id": "T-0083",
+      "title": "Team sync on Client portal",
+      "description": "Double-check the requirements before marking this done.",
+      "category": "Work",
+      "priority": "High",
+      "priority_source": "auto",
+      "status": "Completed",
+      "created_at": "2026-10-21",
+      "due_date": "2026-10-31",
+      "completed_at": "2026-11-01",
+      "estimated_hours": 1.5,
+      "actual_hours": 1.4,
+      "tags": [
+        "meeting",
+        "review"
+      ],
+      "notes": ""
+    },
+    {
+      "task_id": "T-0084",
+      "title": "Team sync on Client portal",
+      "description": "Block 45 minutes of focused time and remove distractions.",
+      "category": "Work",
+      "priority": "High",
+      "priority_source": "auto",
+      "status": "Completed",
+      "created_at": "2026-10-21",
+      "due_date": "2026-10-24",
+      "completed_at": "2026-10-23",
+      "estimated_hours": 6.0,
+      "actual_hours": 6.3,
+      "tags": [
+        "deadline",
+        "documentation"
+      ],
+      "notes": ""
+    },
+    {
+      "task_id": "T-0085",
+      "title": "Fix desk setup",
+      "description": "Double-check the requirements before marking this done.",
+      "category": "Other",
+      "priority": "Low",
+      "priority_source": "auto",
+      "status": "Completed",
+      "created_at": "2026-10-22",
+      "due_date": "2026-11-05",
+      "completed_at": "2026-11-03",
+      "estimated_hours": 1.0,
+      "actual_hours": 1.3,
+      "tags": [
+        "reading",
+        "admin"
+      ],
+      "notes": ""
+    },
+    {
+      "task_id": "T-0086",
+      "title": "Morning run",
+      "description": "Block 45 minutes of focused time and remove distractions.",
+      "category": "Health",
+      "priority": "Critical",
+      "priority_source": "auto",
+      "status": "Completed",
+      "created_at": "2026-10-22",
+      "due_date": "2026-10-23",
+      "completed_at": "2026-10-23",
+      "estimated_hours": 8.0,
+      "actual_hours": 8.6,
+      "tags": [
+        "exercise",
+        "appointment"
+      ],
+      "notes": ""
+    },
+    {
+      "task_id": "T-0087",
+      "title": "Revise Economics notes",
+      "description": "Block 45 minutes of focused time and remove distractions.",
+      "category": "Study",
+      "priority": "High",
+      "priority_source": "auto",
+      "status": "Completed",
+      "created_at": "2026-10-22",
+      "due_date": "2026-10-25",
+      "completed_at": "2026-10-25",
+      "estimated_hours": 2.0,
+      "actual_hours": 2.6,
+      "tags": [
+        "notes",
+        "revision"
+      ],
+      "notes": ""
+    },
+    {
+      "task_id": "T-0088",
+      "title": "Fix desk setup",
+      "description": "Follow up on outstanding items and record the outcome.",
+      "category": "Other",
+      "priority": "High",
+      "priority_source": "auto",
+      "status": "Pending",
+      "created_at": "2026-10-23",
+      "due_date": "2026-10-24",
+      "completed_at": null,
+      "estimated_hours": 2.0,
+      "actual_hours": 0.0,
+      "tags": [
+        "misc",
+        "maintenance"
+      ],
+      "notes": ""
+    },
+    {
+      "task_id": "T-0089",
+      "title": "Sort email inbox",
+      "description": "Break the work into small steps and finish the first one today.",
+      "category": "Other",
+      "priority": "Medium",
+      "priority_source": "auto",
+      "status": "Pending",
+      "created_at": "2026-10-24",
+      "due_date": "2026-11-03",
+      "completed_at": null,
+      "estimated_hours": 1.5,
+      "actual_hours": 0.0,
+      "tags": [
+        "misc",
+        "reading"
+      ],
+      "notes": ""
+    },
+    {
+      "task_id": "T-0090",
+      "title": "Renew subscription",
+      "description": "Block 45 minutes of focused time and remove distractions.",
+      "category": "Other",
+      "priority": "High",
+      "priority_source": "auto",
+      "status": "Completed",
+      "created_at": "2026-10-25",
+      "due_date": "2026-10-27",
+      "completed_at": "2026-10-26",
+      "estimated_hours": 8.0,
+      "actual_hours": 6.1,
+      "tags": [
+        "reading",
+        "admin"
+      ],
+      "notes": ""
+    },
+    {
+      "task_id": "T-0091",
+      "title": "Revise Networks notes",
+      "description": "Block 45 minutes of focused time and remove distractions.",
+      "category": "Study",
+      "priority": "High",
+      "priority_source": "auto",
+      "status": "Completed",
+      "created_at": "2026-10-26",
+      "due_date": "2026-11-05",
+      "completed_at": "2026-10-26",
+      "estimated_hours": 2.0,
+      "actual_hours": 1.5,
+      "tags": [
+        "assignment",
+        "revision"
+      ],
+      "notes": ""
+    },
+    {
+      "task_id": "T-0092",
+      "title": "Prepare for Python quiz",
+      "description": "Follow up on outstanding items and record the outcome.",
+      "category": "Study",
+      "priority": "Critical",
+      "priority_source": "auto",
+      "status": "Completed",
+      "created_at": "2026-10-27",
+      "due_date": "2026-10-29",
+      "completed_at": "2026-10-29",
+      "estimated_hours": 2.0,
+      "actual_hours": 1.4,
+      "tags": [
+        "assignment",
+        "exam"
+      ],
+      "notes": ""
+    },
+    {
+      "task_id": "T-0093",
+      "title": "Team sync on Capstone",
+      "description": "Follow up on outstanding items and record the outcome.",
+      "category": "Work",
+      "priority": "Critical",
+      "priority_source": "auto",
+      "status": "Completed",
+      "created_at": "2026-10-27",
+      "due_date": "2026-10-29",
+      "completed_at": "2026-11-03",
+      "estimated_hours": 0.5,
+      "actual_hours": 0.5,
+      "tags": [
+        "review",
+        "meeting"
+      ],
+      "notes": ""
+    },
+    {
+      "task_id": "T-0094",
+      "title": "Finish Capstone report",
+      "description": "Follow up on outstanding items and record the outcome.",
+      "category": "Work",
+      "priority": "Critical",
+      "priority_source": "auto",
+      "status": "Completed",
+      "created_at": "2026-10-28",
+      "due_date": "2026-11-02",
+      "completed_at": "2026-10-28",
+      "estimated_hours": 8.0,
+      "actual_hours": 8.0,
+      "tags": [
+        "meeting",
+        "review"
+      ],
+      "notes": ""
+    },
+    {
+      "task_id": "T-0095",
+      "title": "File tax receipts",
+      "description": "Break the work into small steps and finish the first one today.",
+      "category": "Finance",
+      "priority": "Medium",
+      "priority_source": "auto",
+      "status": "Completed",
+      "created_at": "2026-10-29",
+      "due_date": "2026-11-08",
+      "completed_at": "2026-11-04",
+      "estimated_hours": 0.5,
+      "actual_hours": 0.5,
+      "tags": [
+        "tax",
+        "savings"
+      ],
+      "notes": ""
+    },
+    {
+      "task_id": "T-0096",
+      "title": "Review monthly budget",
+      "description": "Capture notes so the next session starts quickly.",
+      "category": "Finance",
+      "priority": "Medium",
+      "priority_source": "auto",
+      "status": "Completed",
+      "created_at": "2026-10-29",
+      "due_date": "2026-11-05",
+      "completed_at": "2026-11-03",
+      "estimated_hours": 1.5,
+      "actual_hours": 1.4,
+      "tags": [
+        "savings",
+        "bills"
+      ],
+      "notes": ""
+    },
+    {
+      "task_id": "T-0097",
+      "title": "Finish Design system report",
+      "description": "Double-check the requirements before marking this done.",
+      "category": "Work",
+      "priority": "High",
+      "priority_source": "auto",
+      "status": "Completed",
+      "created_at": "2026-10-30",
+      "due_date": "2026-11-09",
+      "completed_at": "2026-11-13",
+      "estimated_hours": 2.0,
+      "actual_hours": 1.8,
+      "tags": [
+        "documentation",
+        "deadline"
+      ],
+      "notes": ""
+    },
+    {
+      "task_id": "T-0098",
+      "title": "Meal prep for the week",
+      "description": "Break the work into small steps and finish the first one today.",
+      "category": "Health",
+      "priority": "Medium",
+      "priority_source": "auto",
+      "status": "Completed",
+      "created_at": "2026-10-30",
+      "due_date": "2026-11-09",
+      "completed_at": "2026-11-06",
+      "estimated_hours": 3.0,
+      "actual_hours": 2.2,
+      "tags": [
+        "exercise",
+        "nutrition"
+      ],
+      "notes": ""
+    },
+    {
+      "task_id": "T-0099",
+      "title": "Gym session",
+      "description": "Break the work into small steps and finish the first one today.",
+      "category": "Health",
+      "priority": "Medium",
+      "priority_source": "auto",
+      "status": "Completed",
+      "created_at": "2026-10-31",
+      "due_date": "2026-11-07",
+      "completed_at": "2026-11-06",
+      "estimated_hours": 4.0,
+      "actual_hours": 5.1,
+      "tags": [
+        "appointment",
+        "wellbeing"
+      ],
+      "notes": ""
+    },
+    {
+      "task_id": "T-0100",
+      "title": "Prepare for Python quiz",
+      "description": "Block 45 minutes of focused time and remove distractions.",
+      "category": "Study",
+      "priority": "High",
+      "priority_source": "auto",
+      "status": "Completed",
+      "created_at": "2026-11-01",
+      "due_date": "2026-11-11",
+      "completed_at": "2026-11-09",
+      "estimated_hours": 8.0,
+      "actual_hours": 7.5,
+      "tags": [
+        "assignment",
+        "notes"
+      ],
+      "notes": ""
+    },
+    {
+      "task_id": "T-0101",
+      "title": "Sort email inbox",
+      "description": "Block 45 minutes of focused time and remove distractions.",
+      "category": "Other",
+      "priority": "High",
+      "priority_source": "auto",
+      "status": "Completed",
+      "created_at": "2026-11-02",
+      "due_date": "2026-11-03",
+      "completed_at": "2026-11-03",
+      "estimated_hours": 3.0,
+      "actual_hours": 3.9,
+      "tags": [
+        "admin",
+        "misc"
+      ],
+      "notes": ""
+    },
+    {
+      "task_id": "T-0102",
+      "title": "File tax receipts",
+      "description": "Follow up on outstanding items and record the outcome.",
+      "category": "Finance",
+      "priority": "High",
+      "priority_source": "auto",
+      "status": "Completed",
+      "created_at": "2026-11-02",
+      "due_date": "2026-11-03",
+      "completed_at": "2026-11-04",
+      "estimated_hours": 1.5,
+      "actual_hours": 1.8,
+      "tags": [
+        "tax",
+        "bills"
+      ],
+      "notes": ""
+    },
+    {
+      "task_id": "T-0103",
+      "title": "Team sync on Client portal",
+      "description": "Follow up on outstanding items and record the outcome.",
+      "category": "Work",
+      "priority": "High",
+      "priority_source": "auto",
+      "status": "Completed",
+      "created_at": "2026-11-02",
+      "due_date": "2026-11-12",
+      "completed_at": "2026-11-03",
+      "estimated_hours": 4.0,
+      "actual_hours": 5.1,
+      "tags": [
+        "deadline",
+        "review"
+      ],
+      "notes": ""
+    },
+    {
+      "task_id": "T-0104",
+      "title": "Read Discrete Maths chapter",
+      "description": "Double-check the requirements before marking this done.",
+      "category": "Study",
+      "priority": "Critical",
+      "priority_source": "auto",
+      "status": "Completed",
+      "created_at": "2026-11-03",
+      "due_date": "2026-11-08",
+      "completed_at": "2026-11-07",
+      "estimated_hours": 8.0,
+      "actual_hours": 6.2,
+      "tags": [
+        "revision",
+        "assignment"
+      ],
+      "notes": ""
+    },
+    {
+      "task_id": "T-0105",
+      "title": "Organise photo library",
+      "description": "Follow up on outstanding items and record the outcome.",
+      "category": "Personal",
+      "priority": "High",
+      "priority_source": "auto",
+      "status": "Completed",
+      "created_at": "2026-11-04",
+      "due_date": "2026-11-05",
+      "completed_at": "2026-11-04",
+      "estimated_hours": 2.0,
+      "actual_hours": 1.7,
+      "tags": [
+        "home",
+        "weekend"
+      ],
+      "notes": ""
+    },
+    {
+      "task_id": "T-0106",
+      "title": "Finish API migration report",
+      "description": "Block 45 minutes of focused time and remove distractions.",
+      "category": "Work",
+      "priority": "High",
+      "priority_source": "auto",
+      "status": "Completed",
+      "created_at": "2026-11-04",
+      "due_date": "2026-11-14",
+      "completed_at": "2026-11-07",
+      "estimated_hours": 6.0,
+      "actual_hours": 6.2,
+      "tags": [
+        "meeting",
+        "deadline"
+      ],
+      "notes": ""
+    },
+    {
+      "task_id": "T-0107",
+      "title": "Revise Networks notes",
+      "description": "Block 45 minutes of focused time and remove distractions.",
+      "category": "Study",
+      "priority": "Medium",
+      "priority_source": "auto",
+      "status": "Completed",
+      "created_at": "2026-11-05",
+      "due_date": "2026-11-19",
+      "completed_at": "2026-11-16",
+      "estimated_hours": 4.0,
+      "actual_hours": 4.5,
+      "tags": [
+        "revision",
+        "assignment"
+      ],
+      "notes": ""
+    },
+    {
+      "task_id": "T-0108",
+      "title": "Practice Python problems",
+      "description": "Double-check the requirements before marking this done.",
+      "category": "Study",
+      "priority": "High",
+      "priority_source": "auto",
+      "status": "Completed",
+      "created_at": "2026-11-05",
+      "due_date": "2026-11-10",
+      "completed_at": "2026-11-12",
+      "estimated_hours": 4.0,
+      "actual_hours": 3.9,
+      "tags": [
+        "revision",
+        "assignment"
+      ],
+      "notes": ""
+    },
+    {
+      "task_id": "T-0109",
+      "title": "Update expense tracker",
+      "description": "Block 45 minutes of focused time and remove distractions.",
+      "category": "Finance",
+      "priority": "Medium",
+      "priority_source": "auto",
+      "status": "Completed",
+      "created_at": "2026-11-05",
+      "due_date": "2026-11-19",
+      "completed_at": "2026-11-13",
+      "estimated_hours": 1.5,
+      "actual_hours": 1.5,
+      "tags": [
+        "savings",
+        "tax"
+      ],
+      "notes": ""
+    },
+    {
+      "task_id": "T-0110",
+      "title": "Call family",
+      "description": "Double-check the requirements before marking this done.",
+      "category": "Personal",
+      "priority": "High",
+      "priority_source": "auto",
+      "status": "Completed",
+      "created_at": "2026-11-06",
+      "due_date": "2026-11-08",
+      "completed_at": "2026-11-08",
+      "estimated_hours": 3.0,
+      "actual_hours": 2.2,
+      "tags": [
+        "weekend",
+        "family"
+      ],
+      "notes": ""
+    },
+    {
+      "task_id": "T-0111",
+      "title": "Doctor appointment",
+      "description": "Block 45 minutes of focused time and remove distractions.",
+      "category": "Health",
+      "priority": "Medium",
+      "priority_source": "auto",
+      "status": "Pending",
+      "created_at": "2026-11-06",
+      "due_date": "2026-11-16",
+      "completed_at": null,
+      "estimated_hours": 4.0,
+      "actual_hours": 0.0,
+      "tags": [
+        "nutrition",
+        "wellbeing"
+      ],
+      "notes": ""
+    },
+    {
+      "task_id": "T-0112",
+      "title": "Read Discrete Maths chapter",
+      "description": "Double-check the requirements before marking this done.",
+      "category": "Study",
+      "priority": "Medium",
+      "priority_source": "auto",
+      "status": "Completed",
+      "created_at": "2026-11-06",
+      "due_date": "2026-11-20",
+      "completed_at": "2026-11-07",
+      "estimated_hours": 3.0,
+      "actual_hours": 2.7,
+      "tags": [
+        "revision",
+        "notes"
+      ],
+      "notes": ""
+    },
+    {
+      "task_id": "T-0113",
+      "title": "Finish Design system report",
+      "description": "Capture notes so the next session starts quickly.",
+      "category": "Work",
+      "priority": "High",
+      "priority_source": "auto",
+      "status": "Completed",
+      "created_at": "2026-11-07",
+      "due_date": "2026-11-14",
+      "completed_at": "2026-11-07",
+      "estimated_hours": 6.0,
+      "actual_hours": 6.0,
+      "tags": [
+        "deadline",
+        "documentation"
+      ],
+      "notes": ""
+    },
+    {
+      "task_id": "T-0114",
+      "title": "Groceries and errands",
+      "description": "Break the work into small steps and finish the first one today.",
+      "category": "Personal",
+      "priority": "Low",
+      "priority_source": "auto",
+      "status": "In Progress",
+      "created_at": "2026-11-08",
+      "due_date": "2026-11-22",
+      "completed_at": null,
+      "estimated_hours": 4.0,
+      "actual_hours": 0.0,
+      "tags": [
+        "home",
+        "errand"
+      ],
+      "notes": ""
+    },
+    {
+      "task_id": "T-0115",
+      "title": "Update Design system documentation",
+      "description": "Block 45 minutes of focused time and remove distractions.",
+      "category": "Work",
+      "priority": "High",
+      "priority_source": "auto",
+      "status": "Completed",
+      "created_at": "2026-11-08",
+      "due_date": "2026-11-15",
+      "completed_at": "2026-11-19",
+      "estimated_hours": 1.5,
+      "actual_hours": 1.4,
+      "tags": [
+        "meeting",
+        "review"
+      ],
+      "notes": ""
+    },
+    {
+      "task_id": "T-0116",
+      "title": "Revise Economics notes",
+      "description": "Capture notes so the next session starts quickly.",
+      "category": "Study",
+      "priority": "High",
+      "priority_source": "auto",
+      "status": "Completed",
+      "created_at": "2026-11-09",
+      "due_date": "2026-11-12",
+      "completed_at": "2026-11-10",
+      "estimated_hours": 3.0,
+      "actual_hours": 2.8,
+      "tags": [
+        "assignment",
+        "notes"
+      ],
+      "notes": ""
+    },
+    {
+      "task_id": "T-0117",
+      "title": "Update Design system documentation",
+      "description": "Capture notes so the next session starts quickly.",
+      "category": "Work",
+      "priority": "High",
+      "priority_source": "auto",
+      "status": "Completed",
+      "created_at": "2026-11-09",
+      "due_date": "2026-11-19",
+      "completed_at": "2026-11-14",
+      "estimated_hours": 1.0,
+      "actual_hours": 1.2,
+      "tags": [
+        "meeting",
+        "review"
+      ],
+      "notes": ""
+    },
+    {
+      "task_id": "T-0118",
+      "title": "Groceries and errands",
+      "description": "Follow up on outstanding items and record the outcome.",
+      "category": "Personal",
+      "priority": "High",
+      "priority_source": "auto",
+      "status": "Completed",
+      "created_at": "2026-11-10",
+      "due_date": "2026-11-12",
+      "completed_at": "2026-11-10",
+      "estimated_hours": 2.0,
+      "actual_hours": 1.7,
+      "tags": [
+        "home",
+        "errand"
+      ],
+      "notes": ""
+    },
+    {
+      "task_id": "T-0119",
+      "title": "Finish Design system report",
+      "description": "Double-check the requirements before marking this done.",
+      "category": "Work",
+      "priority": "Medium",
+      "priority_source": "auto",
+      "status": "Completed",
+      "created_at": "2026-11-10",
+      "due_date": "2026-11-24",
+      "completed_at": "2026-11-29",
+      "estimated_hours": 0.5,
+      "actual_hours": 0.4,
+      "tags": [
+        "deadline",
+        "meeting"
+      ],
+      "notes": ""
+    },
+    {
+      "task_id": "T-0120",
+      "title": "Evening walk",
+      "description": "Double-check the requirements before marking this done.",
+      "category": "Health",
+      "priority": "High",
+      "priority_source": "auto",
+      "status": "Completed",
+      "created_at": "2026-11-11",
+      "due_date": "2026-11-12",
+      "completed_at": "2026-11-12",
+      "estimated_hours": 6.0,
+      "actual_hours": 6.6,
+      "tags": [
+        "nutrition",
+        "appointment"
+      ],
+      "notes": ""
+    },
+    {
+      "task_id": "T-0121",
+      "title": "Read article backlog",
+      "description": "Double-check the requirements before marking this done.",
+      "category": "Other",
+      "priority": "Medium",
+      "priority_source": "auto",
+      "status": "Completed",
+      "created_at": "2026-11-12",
+      "due_date": "2026-11-22",
+      "completed_at": "2026-11-18",
+      "estimated_hours": 8.0,
+      "actual_hours": 8.2,
+      "tags": [
+        "maintenance",
+        "admin"
+      ],
+      "notes": ""
+    },
+    {
+      "task_id": "T-0122",
+      "title": "Practice Statistics problems",
+      "description": "Break the work into small steps and finish the first one today.",
+      "category": "Study",
+      "priority": "Medium",
+      "priority_source": "auto",
+      "status": "Completed",
+      "created_at": "2026-11-13",
+      "due_date": "2026-11-27",
+      "completed_at": "2026-11-26",
+      "estimated_hours": 4.0,
+      "actual_hours": 4.1,
+      "tags": [
+        "exam",
+        "revision"
+      ],
+      "notes": ""
+    },
+    {
+      "task_id": "T-0123",
+      "title": "Meal prep for the week",
+      "description": "Break the work into small steps and finish the first one today.",
+      "category": "Health",
+      "priority": "High",
+      "priority_source": "auto",
+      "status": "Completed",
+      "created_at": "2026-11-13",
+      "due_date": "2026-11-15",
+      "completed_at": "2026-11-19",
+      "estimated_hours": 6.0,
+      "actual_hours": 7.7,
+      "tags": [
+        "wellbeing",
+        "exercise"
+      ],
+      "notes": ""
+    },
+    {
+      "task_id": "T-0124",
+      "title": "Update Client portal documentation",
+      "description": "Follow up on outstanding items and record the outcome.",
+      "category": "Work",
+      "priority": "Critical",
+      "priority_source": "auto",
+      "status": "Completed",
+      "created_at": "2026-11-14",
+      "due_date": "2026-11-16",
+      "completed_at": "2026-11-16",
+      "estimated_hours": 0.5,
+      "actual_hours": 0.6,
+      "tags": [
+        "deadline",
+        "meeting"
+      ],
+      "notes": ""
+    },
+    {
+      "task_id": "T-0125",
+      "title": "Pay utility bills",
+      "description": "Break the work into small steps and finish the first one today.",
+      "category": "Finance",
+      "priority": "High",
+      "priority_source": "auto",
+      "status": "Pending",
+      "created_at": "2026-11-15",
+      "due_date": "2026-11-20",
+      "completed_at": null,
+      "estimated_hours": 0.5,
+      "actual_hours": 0.0,
+      "tags": [
+        "savings",
+        "budget"
+      ],
+      "notes": ""
+    },
+    {
+      "task_id": "T-0126",
+      "title": "Organise photo library",
+      "description": "Capture notes so the next session starts quickly.",
+      "category": "Personal",
+      "priority": "High",
+      "priority_source": "auto",
+      "status": "Completed",
+      "created_at": "2026-11-16",
+      "due_date": "2026-11-17",
+      "completed_at": "2026-11-16",
+      "estimated_hours": 3.0,
+      "actual_hours": 2.9,
+      "tags": [
+        "weekend",
+        "errand"
+      ],
+      "notes": ""
+    },
+    {
+      "task_id": "T-0127",
+      "title": "Read Economics chapter",
+      "description": "Follow up on outstanding items and record the outcome.",
+      "category": "Study",
+      "priority": "Critical",
+      "priority_source": "auto",
+      "status": "Completed",
+      "created_at": "2026-11-16",
+      "due_date": "2026-11-17",
+      "completed_at": "2026-11-16",
+      "estimated_hours": 2.0,
+      "actual_hours": 2.2,
+      "tags": [
+        "notes",
+        "revision"
+      ],
+      "notes": ""
+    },
+    {
+      "task_id": "T-0128",
+      "title": "Groceries and errands",
+      "description": "Block 45 minutes of focused time and remove distractions.",
+      "category": "Personal",
+      "priority": "High",
+      "priority_source": "auto",
+      "status": "Completed",
+      "created_at": "2026-11-16",
+      "due_date": "2026-11-17",
+      "completed_at": "2026-11-17",
+      "estimated_hours": 0.5,
+      "actual_hours": 0.7,
+      "tags": [
+        "errand",
+        "home"
+      ],
+      "notes": ""
+    },
+    {
+      "task_id": "T-0129",
+      "title": "Finish Client portal report",
+      "description": "Double-check the requirements before marking this done.",
+      "category": "Work",
+      "priority": "Critical",
+      "priority_source": "auto",
+      "status": "Completed",
+      "created_at": "2026-11-17",
+      "due_date": "2026-11-19",
+      "completed_at": "2026-11-19",
+      "estimated_hours": 0.5,
+      "actual_hours": 0.4,
+      "tags": [
+        "documentation",
+        "review"
+      ],
+      "notes": ""
+    },
+    {
+      "task_id": "T-0130",
+      "title": "Complete Statistics assignment",
+      "description": "Block 45 minutes of focused time and remove distractions.",
+      "category": "Study",
+      "priority": "Critical",
+      "priority_source": "auto",
+      "status": "Completed",
+      "created_at": "2026-11-17",
+      "due_date": "2026-11-18",
+      "completed_at": "2026-11-19",
+      "estimated_hours": 3.0,
+      "actual_hours": 2.7,
+      "tags": [
+        "notes",
+        "exam"
+      ],
+      "notes": ""
+    },
+    {
+      "task_id": "T-0131",
+      "title": "Complete Databases assignment",
+      "description": "Block 45 minutes of focused time and remove distractions.",
+      "category": "Study",
+      "priority": "Medium",
+      "priority_source": "auto",
+      "status": "Pending",
+      "created_at": "2026-11-18",
+      "due_date": "2026-12-02",
+      "completed_at": null,
+      "estimated_hours": 0.5,
+      "actual_hours": 0.0,
+      "tags": [
+        "exam",
+        "revision"
+      ],
+      "notes": ""
+    },
+    {
+      "task_id": "T-0132",
+      "title": "Doctor appointment",
+      "description": "Double-check the requirements before marking this done.",
+      "category": "Health",
+      "priority": "High",
+      "priority_source": "auto",
+      "status": "In Progress",
+      "created_at": "2026-11-18",
+      "due_date": "2026-11-23",
+      "completed_at": null,
+      "estimated_hours": 4.0,
+      "actual_hours": 0.0,
+      "tags": [
+        "wellbeing",
+        "nutrition"
+      ],
+      "notes": ""
+    },
+    {
+      "task_id": "T-0133",
+      "title": "Groceries and errands",
+      "description": "Break the work into small steps and finish the first one today.",
+      "category": "Personal",
+      "priority": "High",
+      "priority_source": "auto",
+      "status": "Completed",
+      "created_at": "2026-11-19",
+      "due_date": "2026-11-20",
+      "completed_at": "2026-11-25",
+      "estimated_hours": 6.0,
+      "actual_hours": 5.3,
+      "tags": [
+        "errand",
+        "home"
+      ],
+      "notes": ""
+    },
+    {
+      "task_id": "T-0134",
+      "title": "Clean workspace",
+      "description": "Block 45 minutes of focused time and remove distractions.",
+      "category": "Personal",
+      "priority": "Medium",
+      "priority_source": "auto",
+      "status": "Completed",
+      "created_at": "2026-11-19",
+      "due_date": "2026-11-29",
+      "completed_at": "2026-11-26",
+      "estimated_hours": 6.0,
+      "actual_hours": 4.4,
+      "tags": [
+        "weekend",
+        "home"
+      ],
+      "notes": ""
+    },
+    {
+      "task_id": "T-0135",
+      "title": "Groceries and errands",
+      "description": "Follow up on outstanding items and record the outcome.",
+      "category": "Personal",
+      "priority": "Medium",
+      "priority_source": "auto",
+      "status": "In Progress",
+      "created_at": "2026-11-19",
+      "due_date": "2026-11-22",
+      "completed_at": null,
+      "estimated_hours": 1.5,
+      "actual_hours": 0.0,
+      "tags": [
+        "weekend",
+        "errand"
+      ],
+      "notes": ""
+    },
+    {
+      "task_id": "T-0136",
+      "title": "Practice Databases problems",
+      "description": "Break the work into small steps and finish the first one today.",
+      "category": "Study",
+      "priority": "High",
+      "priority_source": "auto",
+      "status": "Completed",
+      "created_at": "2026-11-20",
+      "due_date": "2026-11-27",
+      "completed_at": "2026-11-25",
+      "estimated_hours": 0.5,
+      "actual_hours": 0.5,
+      "tags": [
+        "assignment",
+        "exam"
+      ],
+      "notes": ""
+    },
+    {
+      "task_id": "T-0137",
+      "title": "Review Capstone pull requests",
+      "description": "Block 45 minutes of focused time and remove distractions.",
+      "category": "Work",
+      "priority": "Critical",
+      "priority_source": "auto",
+      "status": "Completed",
+      "created_at": "2026-11-21",
+      "due_date": "2026-11-22",
+      "completed_at": "2026-11-21",
+      "estimated_hours": 1.5,
+      "actual_hours": 1.3,
+      "tags": [
+        "documentation",
+        "meeting"
+      ],
+      "notes": ""
+    },
+    {
+      "task_id": "T-0138",
+      "title": "Update Capstone documentation",
+      "description": "Block 45 minutes of focused time and remove distractions.",
+      "category": "Work",
+      "priority": "Critical",
+      "priority_source": "auto",
+      "status": "Completed",
+      "created_at": "2026-11-22",
+      "due_date": "2026-11-24",
+      "completed_at": "2026-11-28",
+      "estimated_hours": 1.0,
+      "actual_hours": 1.3,
+      "tags": [
+        "review",
+        "documentation"
+      ],
+      "notes": ""
+    },
+    {
+      "task_id": "T-0139",
+      "title": "Prepare for Databases quiz",
+      "description": "Capture notes so the next session starts quickly.",
+      "category": "Study",
+      "priority": "Medium",
+      "priority_source": "auto",
+      "status": "Completed",
+      "created_at": "2026-11-22",
+      "due_date": "2026-12-06",
+      "completed_at": "2026-12-02",
+      "estimated_hours": 1.5,
+      "actual_hours": 1.8,
+      "tags": [
+        "assignment",
+        "revision"
+      ],
+      "notes": ""
+    },
+    {
+      "task_id": "T-0140",
+      "title": "Back up laptop",
+      "description": "Break the work into small steps and finish the first one today.",
+      "category": "Other",
+      "priority": "High",
+      "priority_source": "auto",
+      "status": "Completed",
+      "created_at": "2026-11-22",
+      "due_date": "2026-11-23",
+      "completed_at": "2026-11-22",
+      "estimated_hours": 4.0,
+      "actual_hours": 4.4,
+      "tags": [
+        "admin",
+        "maintenance"
+      ],
+      "notes": ""
+    },
+    {
+      "task_id": "T-0141",
+      "title": "Doctor appointment",
+      "description": "Break the work into small steps and finish the first one today.",
+      "category": "Health",
+      "priority": "Medium",
+      "priority_source": "auto",
+      "status": "Cancelled",
+      "created_at": "2026-11-23",
+      "due_date": "2026-12-07",
+      "completed_at": null,
+      "estimated_hours": 6.0,
+      "actual_hours": 0.0,
+      "tags": [
+        "nutrition",
+        "wellbeing"
+      ],
+      "notes": ""
+    },
+    {
+      "task_id": "T-0142",
+      "title": "Plan Dashboard sprint",
+      "description": "Break the work into small steps and finish the first one today.",
+      "category": "Work",
+      "priority": "Medium",
+      "priority_source": "auto",
+      "status": "Completed",
+      "created_at": "2026-11-24",
+      "due_date": "2026-12-08",
+      "completed_at": "2026-12-02",
+      "estimated_hours": 1.5,
+      "actual_hours": 1.9,
+      "tags": [
+        "meeting",
+        "review"
+      ],
+      "notes": ""
+    },
+    {
+      "task_id": "T-0143",
+      "title": "Complete Python assignment",
+      "description": "Block 45 minutes of focused time and remove distractions.",
+      "category": "Study",
+      "priority": "High",
+      "priority_source": "auto",
+      "status": "Completed",
+      "created_at": "2026-11-24",
+      "due_date": "2026-12-04",
+      "completed_at": "2026-12-02",
+      "estimated_hours": 2.0,
+      "actual_hours": 2.5,
+      "tags": [
+        "assignment",
+        "exam"
+      ],
+      "notes": ""
+    },
+    {
+      "task_id": "T-0144",
+      "title": "Review Design system pull requests",
+      "description": "Capture notes so the next session starts quickly.",
+      "category": "Work",
+      "priority": "Critical",
+      "priority_source": "auto",
+      "status": "Completed",
+      "created_at": "2026-11-25",
+      "due_date": "2026-11-26",
+      "completed_at": "2026-11-25",
+      "estimated_hours": 1.5,
+      "actual_hours": 1.7,
+      "tags": [
+        "review",
+        "documentation"
+      ],
+      "notes": ""
+    },
+    {
+      "task_id": "T-0145",
+      "title": "Revise Statistics notes",
+      "description": "Break the work into small steps and finish the first one today.",
+      "category": "Study",
+      "priority": "High",
+      "priority_source": "auto",
+      "status": "Completed",
+      "created_at": "2026-11-25",
+      "due_date": "2026-12-05",
+      "completed_at": "2026-12-01",
+      "estimated_hours": 3.0,
+      "actual_hours": 3.3,
+      "tags": [
+        "notes",
+        "exam"
+      ],
+      "notes": ""
+    },
+    {
+      "task_id": "T-0146",
+      "title": "Clean workspace",
+      "description": "Double-check the requirements before marking this done.",
+      "category": "Personal",
+      "priority": "Low",
+      "priority_source": "auto",
+      "status": "Completed",
+      "created_at": "2026-11-25",
+      "due_date": "2026-12-09",
+      "completed_at": "2026-11-25",
+      "estimated_hours": 6.0,
+      "actual_hours": 4.8,
+      "tags": [
+        "weekend",
+        "home"
+      ],
+      "notes": ""
+    },
+    {
+      "task_id": "T-0147",
+      "title": "Clean workspace",
+      "description": "Follow up on outstanding items and record the outcome.",
+      "category": "Personal",
+      "priority": "Medium",
+      "priority_source": "auto",
+      "status": "In Progress",
+      "created_at": "2026-11-26",
+      "due_date": "2026-12-06",
+      "completed_at": null,
+      "estimated_hours": 4.0,
+      "actual_hours": 0.0,
+      "tags": [
+        "family",
+        "weekend"
+      ],
+      "notes": ""
+    },
+    {
+      "task_id": "T-0148",
+      "title": "Update Client portal documentation",
+      "description": "Double-check the requirements before marking this done.",
+      "category": "Work",
+      "priority": "High",
+      "priority_source": "auto",
+      "status": "Completed",
+      "created_at": "2026-11-27",
+      "due_date": "2026-12-02",
+      "completed_at": "2026-11-30",
+      "estimated_hours": 2.0,
+      "actual_hours": 2.5,
+      "tags": [
+        "deadline",
+        "meeting"
+      ],
+      "notes": ""
+    },
+    {
+      "task_id": "T-0149",
+      "title": "Evening walk",
+      "description": "Double-check the requirements before marking this done.",
+      "category": "Health",
+      "priority": "High",
+      "priority_source": "auto",
+      "status": "Completed",
+      "created_at": "2026-11-27",
+      "due_date": "2026-11-29",
+      "completed_at": "2026-11-28",
+      "estimated_hours": 1.5,
+      "actual_hours": 1.9,
+      "tags": [
+        "exercise",
+        "wellbeing"
+      ],
+      "notes": ""
+    },
+    {
+      "task_id": "T-0150",
+      "title": "Call family",
+      "description": "Break the work into small steps and finish the first one today.",
+      "category": "Personal",
+      "priority": "Medium",
+      "priority_source": "auto",
+      "status": "Completed",
+      "created_at": "2026-11-28",
+      "due_date": "2026-12-01",
+      "completed_at": "2026-12-01",
+      "estimated_hours": 0.5,
+      "actual_hours": 0.4,
+      "tags": [
+        "errand",
+        "home"
+      ],
+      "notes": ""
+    },
+    {
+      "task_id": "T-0151",
+      "title": "Practice Discrete Maths problems",
+      "description": "Block 45 minutes of focused time and remove distractions.",
+      "category": "Study",
+      "priority": "Medium",
+      "priority_source": "auto",
+      "status": "Completed",
+      "created_at": "2026-11-28",
+      "due_date": "2026-12-12",
+      "completed_at": "2026-12-02",
+      "estimated_hours": 6.0,
+      "actual_hours": 6.4,
+      "tags": [
+        "exam",
+        "revision"
+      ],
+      "notes": ""
+    },
+    {
+      "task_id": "T-0152",
+      "title": "Update Client portal documentation",
+      "description": "Block 45 minutes of focused time and remove distractions.",
+      "category": "Work",
+      "priority": "Medium",
+      "priority_source": "auto",
+      "status": "Completed",
+      "created_at": "2026-11-28",
+      "due_date": "2026-12-12",
+      "completed_at": "2026-12-02",
+      "estimated_hours": 1.0,
+      "actual_hours": 1.2,
+      "tags": [
+        "review",
+        "meeting"
+      ],
+      "notes": ""
+    },
+    {
+      "task_id": "T-0153",
+      "title": "Organise photo library",
+      "description": "Capture notes so the next session starts quickly.",
+      "category": "Personal",
+      "priority": "High",
+      "priority_source": "auto",
+      "status": "Completed",
+      "created_at": "2026-11-29",
+      "due_date": "2026-11-30",
+      "completed_at": "2026-12-02",
+      "estimated_hours": 1.5,
+      "actual_hours": 1.5,
+      "tags": [
+        "home",
+        "weekend"
+      ],
+      "notes": ""
+    },
+    {
+      "task_id": "T-0154",
+      "title": "Update Client portal documentation",
+      "description": "Block 45 minutes of focused time and remove distractions.",
+      "category": "Work",
+      "priority": "High",
+      "priority_source": "auto",
+      "status": "Completed",
+      "created_at": "2026-11-30",
+      "due_date": "2026-12-07",
+      "completed_at": "2026-12-02",
+      "estimated_hours": 4.0,
+      "actual_hours": 4.6,
+      "tags": [
+        "documentation",
+        "meeting"
+      ],
+      "notes": ""
+    },
+    {
+      "task_id": "T-0155",
+      "title": "Finish Design system report",
+      "description": "Block 45 minutes of focused time and remove distractions.",
+      "category": "Work",
+      "priority": "High",
+      "priority_source": "auto",
+      "status": "In Progress",
+      "created_at": "2026-11-30",
+      "due_date": "2026-12-03",
+      "completed_at": null,
+      "estimated_hours": 0.5,
+      "actual_hours": 0.0,
+      "tags": [
+        "deadline",
+        "review"
+      ],
+      "notes": ""
+    },
+    {
+      "task_id": "T-0156",
+      "title": "Read Python chapter",
+      "description": "Break the work into small steps and finish the first one today.",
+      "category": "Study",
+      "priority": "High",
+      "priority_source": "auto",
+      "status": "Completed",
+      "created_at": "2026-11-30",
+      "due_date": "2026-12-10",
+      "completed_at": "2026-11-30",
+      "estimated_hours": 6.0,
+      "actual_hours": 6.4,
+      "tags": [
+        "assignment",
+        "revision"
+      ],
+      "notes": ""
+    },
+    {
+      "task_id": "T-0157",
+      "title": "Update Dashboard documentation",
+      "description": "Break the work into small steps and finish the first one today.",
+      "category": "Work",
+      "priority": "Critical",
+      "priority_source": "auto",
+      "status": "Pending",
+      "created_at": "2026-12-01",
+      "due_date": "2026-12-06",
+      "completed_at": null,
+      "estimated_hours": 8.0,
+      "actual_hours": 0.0,
+      "tags": [
+        "deadline",
+        "review"
+      ],
+      "notes": ""
+    },
+    {
+      "task_id": "T-0158",
+      "title": "Practice Discrete Maths problems",
+      "description": "Block 45 minutes of focused time and remove distractions.",
+      "category": "Study",
+      "priority": "High",
+      "priority_source": "auto",
+      "status": "Completed",
+      "created_at": "2026-12-01",
+      "due_date": "2026-12-08",
+      "completed_at": "2026-12-02",
+      "estimated_hours": 6.0,
+      "actual_hours": 6.3,
+      "tags": [
+        "notes",
+        "revision"
+      ],
+      "notes": ""
+    },
+    {
+      "task_id": "T-0159",
+      "title": "Review Client portal pull requests",
+      "description": "Double-check the requirements before marking this done.",
+      "category": "Work",
+      "priority": "Medium",
+      "priority_source": "auto",
+      "status": "In Progress",
+      "created_at": "2026-12-02",
+      "due_date": "2026-12-16",
+      "completed_at": null,
+      "estimated_hours": 3.0,
+      "actual_hours": 0.0,
+      "tags": [
+        "review",
+        "deadline"
+      ],
+      "notes": ""
+    },
+    {
+      "task_id": "T-0160",
+      "title": "Review Capstone pull requests",
+      "description": "Double-check the requirements before marking this done.",
+      "category": "Work",
+      "priority": "High",
+      "priority_source": "auto",
+      "status": "In Progress",
+      "created_at": "2026-12-02",
+      "due_date": "2026-12-09",
+      "completed_at": null,
+      "estimated_hours": 6.0,
+      "actual_hours": 0.0,
+      "tags": [
+        "review",
+        "meeting"
+      ],
+      "notes": ""
+    },
+    {
+      "task_id": "T-0161",
+      "title": "Review Capstone pull requests",
+      "description": "Double-check the requirements before marking this done.",
+      "category": "Work",
+      "priority": "Critical",
+      "priority_source": "auto",
+      "status": "In Progress",
+      "created_at": "2026-12-02",
+      "due_date": "2026-12-05",
+      "completed_at": null,
+      "estimated_hours": 8.0,
+      "actual_hours": 0.0,
+      "tags": [
+        "deadline",
+        "meeting"
+      ],
+      "notes": ""
+    }
+  ]
+}

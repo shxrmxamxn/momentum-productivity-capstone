@@ -1,0 +1,13 @@
+==============================================================================
+ MOMENTUM  v1.0.0   |   Integrated Productivity Management System
+==============================================================================
+ Scripted run | store: C:\Users\amans\OneDrive\ドキュメント\Default Project\momentum-productivity\data\tasks.json
+==============================================================================
+
+--- Charts written ------------------------------------------------------------
+  charts\01_weekly_completion_trend.png  (109.8 KB)
+  charts\02_category_completion_rate.png  (45.3 KB)
+  charts\03_status_breakdown.png  (59.9 KB)
+  charts\04_estimate_vs_actual.png  (83.3 KB)
+  charts\05_weekday_heatmap.png  (73.6 KB)
+  charts\06_priority_breakdown.png  (43.8 KB)

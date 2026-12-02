@@ -1,0 +1,48 @@
+==============================================================================
+ MOMENTUM  v1.0.0   |   Integrated Productivity Management System
+==============================================================================
+ Welcome. Everything is stored locally in data/tasks.json.
+==============================================================================
+
+  Total tasks        : 161
+  Pending            : 14
+  In progress        : 10
+  Completed          : 128
+  Cancelled          : 9
+  Overdue            : 17
+  Due in next 7 days : 2
+  Completion rate    : 84.2%
+  Productivity score : 83.1/100
+
+  Most urgent overdue tasks:
++--------+--------------------------------+------------+------------+-------------+
+| ID     | Title                          | Priority   | Due        | Days late   |
++========+================================+============+============+=============+
+| T-0003 | Read Databases chapter         | Critical   | 2026-09-07 | 86          |
++--------+--------------------------------+------------+------------+-------------+
+| T-0013 | Practice Databases problems    | Critical   | 2026-09-11 | 82          |
++--------+--------------------------------+------------+------------+-------------+
+| T-0005 | Complete Databases assignment  | Medium     | 2026-09-20 | 73          |
++--------+--------------------------------+------------+------------+-------------+
+| T-0014 | Prepare for Python quiz        | High       | 2026-09-21 | 72          |
++--------+--------------------------------+------------+------------+-------------+
+| T-0042 | Review Client portal pull re.. | High       | 2026-09-30 | 63          |
++--------+--------------------------------+------------+------------+-------------+
+
+ TASK MANAGEMENT
+   1  Dashboard                    2  List / filter tasks
+   3  Search tasks                 4  Add task
+   5  View task details            6  Update task
+   7  Complete task                8  Start task
+   9  Delete task (archives)
+ ANALYTICS & OUTPUT
+  10  Productivity summary        11  Category / priority tables
+  12  Generate charts             13  Rebuild report
+ DATA TOOLS
+  14  Seed sample data            15  Export tasks to CSV
+  16  Import tasks from CSV       17  Create timestamped backup
+   0  Exit
+
+  Select an option: 
+  Data saved. Goodbye.
+

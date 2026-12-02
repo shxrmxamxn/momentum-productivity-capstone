@@ -1,0 +1,86 @@
+{
+  "application": "Momentum",
+  "count": 4,
+  "tasks": [
+    {
+      "task_id": "T-0162",
+      "title": "Demo: Draft capstone presentation slides",
+      "description": "Outline problem, design and results for the final demo.",
+      "category": "Study",
+      "priority": "Critical",
+      "priority_source": "manual",
+      "status": "Pending",
+      "created_at": "2026-12-02",
+      "due_date": "2026-12-03",
+      "completed_at": null,
+      "estimated_hours": 3.0,
+      "actual_hours": 0.0,
+      "tags": [
+        "demo",
+        "capstone"
+      ],
+      "notes": "Bring printed metrics table as a backup for the demo.",
+      "archived_at": "2026-12-02T19:18:13"
+    },
+    {
+      "task_id": "T-0163",
+      "title": "Demo: Rehearse the live walkthrough",
+      "description": "Run the CLI once end to end and time it.",
+      "category": "Work",
+      "priority": "Critical",
+      "priority_source": "auto",
+      "status": "Completed",
+      "created_at": "2026-12-02",
+      "due_date": "2026-12-04",
+      "completed_at": "2026-12-02",
+      "estimated_hours": 1.5,
+      "actual_hours": 1.75,
+      "tags": [
+        "demo",
+        "rehearsal"
+      ],
+      "notes": "",
+      "archived_at": "2026-12-02T19:18:13"
+    },
+    {
+      "task_id": "T-0162",
+      "title": "Demo: Draft capstone presentation slides",
+      "description": "Outline problem, design and results for the final demo.",
+      "category": "Study",
+      "priority": "Critical",
+      "priority_source": "manual",
+      "status": "Pending",
+      "created_at": "2026-12-02",
+      "due_date": "2026-12-03",
+      "completed_at": null,
+      "estimated_hours": 3.0,
+      "actual_hours": 0.0,
+      "tags": [
+        "demo",
+        "capstone"
+      ],
+      "notes": "Bring printed metrics table as a backup for the demo.",
+      "archived_at": "2026-12-02T19:18:24"
+    },
+    {
+      "task_id": "T-0163",
+      "title": "Demo: Rehearse the live walkthrough",
+      "description": "Run the CLI once end to end and time it.",
+      "category": "Work",
+      "priority": "Critical",
+      "priority_source": "auto",
+      "status": "Completed",
+      "created_at": "2026-12-02",
+      "due_date": "2026-12-04",
+      "completed_at": "2026-12-02",
+      "estimated_hours": 1.5,
+      "actual_hours": 1.75,
+      "tags": [
+        "demo",
+        "rehearsal"
+      ],
+      "notes": "",
+      "archived_at": "2026-12-02T19:18:24"
+    }
+  ]
+}
