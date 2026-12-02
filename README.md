@@ -4,6 +4,13 @@ A single Python application for managing tasks, analysing productivity trends an
 generating visual insights. Built as a capstone project covering design,
 implementation, analytics, testing and documentation.
 
+| Capstone submission | |
+|---|---|
+| **Author** | Aman Sharma |
+| **Roll No.** | 2601060055 |
+| **Course** | Python Programming - Capstone Project |
+| **GitHub** | [@shxrmxamxn](https://github.com/shxrmxamxn) |
+
 ![Python](https://img.shields.io/badge/Python-3.11-3776AB?logo=python&logoColor=white)
 ![pandas](https://img.shields.io/badge/pandas-2.x-150458?logo=pandas&logoColor=white)
 ![matplotlib](https://img.shields.io/badge/matplotlib-3.9-11557C?logo=matplotlib&logoColor=white)
@@ -303,6 +310,16 @@ python scripts/seed_data.py
 - Priority scoring is rule-based rather than learned from behaviour.
 - Charts are static PNGs; an interactive dashboard would improve exploration.
 - Planned: calendar integration, reminders and recurring tasks.
+
+---
+
+## Author
+
+**Aman Sharma** — Roll No. **2601060055**
+Python Programming - Capstone Project
+
+- GitHub: [@shxrmxamxn](https://github.com/shxrmxamxn)
+- Repository: [momentum-productivity-capstone](https://github.com/shxrmxamxn/momentum-productivity-capstone)
 
 ---
 

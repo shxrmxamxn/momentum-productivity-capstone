@@ -15,7 +15,11 @@ from .charts import ChartGenerator
 from .config import (
     APP_NAME,
     APP_VERSION,
+    AUTHOR_GITHUB,
+    AUTHOR_NAME,
+    AUTHOR_ROLL,
     CHARTS_DIR,
+    COURSE,
     DATA_DIR,
     SAMPLE_FILE,
     TRACE_DIR,
@@ -339,7 +343,9 @@ def build_report(
 
     body = f"""# {APP_NAME} - Integrated Productivity Management System
 
-**Capstone project report** | Python 3.11 | pandas, matplotlib, tabulate, pytest
+**Author:** {AUTHOR_NAME} | **Roll No:** {AUTHOR_ROLL} | **GitHub:** {AUTHOR_GITHUB}
+**Course:** {COURSE}
+**Stack:** Python 3.11, pandas, matplotlib, tabulate, pytest
 **Generated:** {today} | **Version:** {APP_VERSION}
 
 ---

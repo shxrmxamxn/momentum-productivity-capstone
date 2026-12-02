@@ -10,6 +10,11 @@ APP_NAME = "Momentum"
 APP_VERSION = "1.0.0"
 SCHEMA_VERSION = 1
 
+AUTHOR_NAME = "Aman Sharma"
+AUTHOR_ROLL = "2601060055"
+AUTHOR_GITHUB = "https://github.com/shxrmxamxn"
+COURSE = "Python Programming - Capstone Project"
+
 # --------------------------------------------------------------------------
 # Paths
 # --------------------------------------------------------------------------

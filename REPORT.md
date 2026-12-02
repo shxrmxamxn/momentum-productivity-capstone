@@ -1,6 +1,8 @@
 # Momentum - Integrated Productivity Management System
 
-**Capstone project report** | Python 3.11 | pandas, matplotlib, tabulate, pytest
+**Author:** Aman Sharma | **Roll No:** 2601060055 | **GitHub:** https://github.com/shxrmxamxn
+**Course:** Python Programming - Capstone Project
+**Stack:** Python 3.11, pandas, matplotlib, tabulate, pytest
 **Generated:** 2026-12-02 | **Version:** 1.0.0
 
 ---
