@@ -1,0 +1,24 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.pytest_cache/
+.venv/
+venv/
+env/
+
+# Editors / OS
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+
+# Runtime artefacts
+logs/*.log
+logs/*.log.*
+data/exports/*.csv
+data/corrupt/*
+data/tasks_backup_*.json
+data/tasks.backup.json
+data/*.bak
+*.tmp
