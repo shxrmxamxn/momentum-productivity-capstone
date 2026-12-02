@@ -10,6 +10,7 @@ implementation, analytics, testing and documentation.
 | **Roll No.** | 2601060055 |
 | **Course** | Python Programming - Capstone Project |
 | **GitHub** | [@shxrmxamxn](https://github.com/shxrmxamxn) |
+| **Submission PDF** | [Momentum_Capstone_Report_Aman_Sharma_2601060055.pdf](Momentum_Capstone_Report_Aman_Sharma_2601060055.pdf) |
 
 ![Python](https://img.shields.io/badge/Python-3.11-3776AB?logo=python&logoColor=white)
 ![pandas](https://img.shields.io/badge/pandas-2.x-150458?logo=pandas&logoColor=white)
@@ -90,6 +91,7 @@ python main.py --all     # seed -> demo -> analytics -> charts -> REPORT.md
 | `python main.py --report` | Rebuild `REPORT.md` from live data |
 | `python main.py --all` | Everything above, in order |
 | `python -m pytest` | Run the 67-case test suite |
+| `python scripts/build_pdf.py` | Rebuild the black-and-white submission PDF |
 
 ### Interactive menu
 
@@ -134,7 +136,8 @@ momentum-productivity/
 ├── tests/                   # 67 pytest cases
 ├── scripts/
 │   ├── seed_data.py         # regenerate data/sample_tasks.json
-│   └── make_screenshots.py  # render console traces as PNG screenshots
+│   ├── make_screenshots.py  # render console traces as PNG screenshots
+│   └── build_pdf.py         # build the submission PDF (black and white)
 ├── data/
 │   ├── tasks.json           # live store (schema-versioned)
 │   ├── sample_tasks.json    # shipped sample records
@@ -145,6 +148,7 @@ momentum-productivity/
 │   ├── output_traces/       # raw console output evidence
 │   └── screenshots/         # rendered terminal screenshots
 ├── REPORT.md                # generated capstone report
+├── Momentum_Capstone_Report_Aman_Sharma_2601060055.pdf
 └── requirements.txt
 ```
 
@@ -287,6 +291,8 @@ python scripts/seed_data.py
 
 ## Documentation
 
+- **[Submission PDF](Momentum_Capstone_Report_Aman_Sharma_2601060055.pdf)** —
+  print-ready black-and-white report; colour appears only in the charts.
 - **[REPORT.md](REPORT.md)** — full capstone report with design decisions,
   live metrics, generated insights and test evidence.
 - **[docs/output_traces/](docs/output_traces/)** — raw console output from every
